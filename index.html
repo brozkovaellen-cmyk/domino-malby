@@ -730,7 +730,7 @@
 
                     <h3 class="text-2xl text-white mb-2 font-medium">Poslat nezávaznou poptávku</h3>
                     <p class="text-xs text-gray-400 mb-8 font-light">
-                        Vaše poptávka letí ihned k nám do schránky. Odpovíme obvykle do 24 hodin.
+                        Po kliknutí se otevře váš e-mailový klient s předvyplněnou poptávkou. Pro její odeslání ji potvrďte tlačítkem Odeslat. Odpovíme obvykle do 24 hodin.
                     </p>
 
                     <!-- Form Element AJAX delivery connected via standard formsubmit interface -->
@@ -741,9 +741,9 @@
                             <div class="w-12 h-12 bg-green-500/20 text-green-400 rounded-full flex items-center justify-center mx-auto">
                                 <i data-lucide="check" class="w-6 h-6"></i>
                             </div>
-                            <h4 class="font-bold text-white text-lg">Poptávka byla úspěšně odeslána!</h4>
+                            <h4 class="font-bold text-white text-lg">Dokončete odeslání e-mailu</h4>
                             <p id="form-success-msg" class="text-xs text-gray-300 leading-relaxed max-w-sm mx-auto">
-                                Děkujeme! Vaše poptávka byla úspěšně doručena. Budeme Vás obratem kontaktovat.
+                                Váš e-mailový klient byl otevřen s předvyplněnou poptávkou. Zkontrolujte prosím okno e-mailu a poptávku odešlete.
                             </p>
                             <button type="button" onclick="resetContactForm()" class="text-xs text-red-400 hover:text-red-500 underline uppercase tracking-widest font-bold mt-4 bg-transparent border-none cursor-pointer">
                                 Odeslat novou zprávu
@@ -793,11 +793,11 @@
 
                             <button id="submit-btn" type="submit" class="w-full bg-white text-black hover:bg-red-600 hover:text-white font-bold text-xs uppercase tracking-widest py-4 transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer">
                                 <i data-lucide="send" class="w-4 h-4"></i>
-                                <span id="btn-text">Odeslat nezávaznou poptávku</span>
+                                <span id="btn-text">Odeslat na e-mail</span>
                             </button>
 
                             <p class="text-[10px] text-gray-500 text-center leading-normal font-light">
-                                Nacenění zdarma na místě. Přímé odeslání do schránky s šifrovaným přenosem.
+                                Nacenění zdarma na místě. Poptávku odešlete ze svého e-mailového klienta.
                             </p>
                         </div>
                     </form>
@@ -1050,7 +1050,7 @@
             
             const btn = document.getElementById('submit-btn');
             btn.disabled = false;
-            document.getElementById('btn-text').textContent = "Odeslat nezávaznou poptávku";
+            document.getElementById('btn-text').textContent = "Odeslat na e-mail";
         }
 
         // Initialize script logic executions
